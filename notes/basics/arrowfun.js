@@ -4,11 +4,10 @@
 // };
 // console.log(greet("hemanth"));
 
-
 //SYNTAX
 // const functionname=(parameters)=>{
-//     code 
-//     return value; 
+//     code
+//     return value;
 // }
 
 //1.NO PARAMETERS

@@ -18,7 +18,6 @@
 // const quantity=3;
 // console.log(`total price = ${price*quantity}`);
 
-
 //CALLING FUNCTIONS
 // function greet(name){
 //     return `welcome ${name}`;

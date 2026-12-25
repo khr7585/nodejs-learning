@@ -20,7 +20,6 @@
 //     addNote
 // };
 
-
 //READ NOTES
 // const fs = require("fs");
 // function listNotes() {
@@ -36,7 +35,6 @@
 //     // addNote,
 //     listNotes
 // };
-
 
 //DELETE ALL NOTES
 // function deleteNotes() {
@@ -54,7 +52,6 @@
 //     deleteNotes
 // };
 
-
 //USE COMMAND-LINE ARGUMENTS
 // const notes = require("./notes");
 // const command = process.argv[2];
@@ -62,7 +59,6 @@
 // if (command === "add") {
 //     notes.addNote(title);
 // }
-
 
 //ADD MORE COMMANDS
 // const notes = require("./notes");

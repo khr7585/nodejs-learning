@@ -7,7 +7,6 @@
 //     console.log("welcome");
 // })
 
-
 //2.PROMISES
 // const promise=new Promise((resolve,reject)=>{
 //     const success=true;
@@ -37,7 +36,7 @@
 // }
 // async function displayData() {
 //     const data=await fetchdata();
-//     console.log(data);   
+//     console.log(data);
 // }
 // displayData();
 

@@ -25,7 +25,7 @@
 // const os = require("os");
 // console.log((os.totalmem() / 1024 / 1024 / 1024).toFixed(2), "GB");
 
-//7.os.freemem()-return the available free memory 
+//7.os.freemem()-return the available free memory
 // const os=require("os");
 // console.log(os.freemem());
 

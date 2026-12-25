@@ -19,7 +19,7 @@
 //4.ASYNC FUNCTIONS-Critical in Node.js, since so much of what you do (database calls, API calls, file reads) is asynchronous
 // async function verifypayment(orderid) {
 // const result=await razorpay.orders.fetch(orderid);
-// return result;   
+// return result;
 // }
 
 //5.CALLBACK FUNCTIONS-A function passed into another function, to be run later. This is the original way Node.js handled async work, before async/await existed

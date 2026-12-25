@@ -4,13 +4,13 @@
 // const app = express();
 // const PORT = process.env.PORT || 3000;
 
-// will change 
+// will change
 // let orderCount = 0;
-// orderCount++; 
+// orderCount++;
 
 //allowed — you're not reassigning `products`, just modifying it
 // const products = [];
-// products.push({ name: "Watch", price: 1200 }); 
+// products.push({ name: "Watch", price: 1200 });
 // console.log("hello")
 
 // const name = "KHR";              // string

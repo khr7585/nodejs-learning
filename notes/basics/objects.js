@@ -13,7 +13,6 @@
 // console.log(details.name);
 // console.log(details.age);
 
-
 //BRACKET NOTATION
 // const details={
 //     name:"hemanth",
